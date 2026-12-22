@@ -1,6 +1,6 @@
 # BookStore
 
-A full-stack MERN bookstore with secure authentication, a searchable catalog, persistent cart, dark mode, and responsive UI.
+A full-stack bookstore with a React storefront and an Express API. Start with the local setup below to run the two services together.
 
 ## Highlights
 
